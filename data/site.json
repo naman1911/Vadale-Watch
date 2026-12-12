@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T06:47Z",
+ "generated": "2026-12-12T16:53Z",
  "lake": {
   "name": "Vadale Lake (Vadale Talao), Old Panvel",
   "area_ha": 9.46
@@ -24,8 +24,8 @@
   "ndvi_weed_strict": 0.3,
   "ndvi_weed_loose": 0.12
  },
- "scenes_checked": 1451,
- "last_scene_date": "2026-12-07",
+ "scenes_checked": 1453,
+ "last_scene_date": "2026-12-12",
  "next_passes": [
   "2026-12-14",
   "2026-12-17",
@@ -4519,6 +4519,18 @@
    "other_pct": 1.0,
    "flag": "",
    "scene_id": "S2B_MSIL2A_20261207T054229_R005_T43QCB_20261207T074626"
+  },
+  {
+   "date": "2026-12-12",
+   "weed_pct": 86.6,
+   "open_water_ha": 1.19,
+   "visible_pct": 100.0,
+   "weed_pct_low": 85.0,
+   "weed_pct_high": 88.0,
+   "weed_ha": 8.19,
+   "other_pct": 0.9,
+   "flag": "",
+   "scene_id": "S2C_MSIL2A_20261212T054231_R005_T43QCB_20261212T090946"
   }
  ]
 }
